@@ -1,0 +1,56 @@
+[
+  {
+    "id": "b6f0a3a2-5c1e-4a52-9d58-0f2f7a1c4e01",
+    "description": "Monthly bus pass",
+    "amount": 25.5,
+    "category": "transport",
+    "date": "2026-12-01",
+    "createdAt": "2026-12-01T08:30:00.000Z",
+    "updatedAt": "2026-12-01T08:30:00.000Z"
+  },
+  {
+    "id": "0c8d2b7e-91a4-4f3b-8e6d-3a5b9c7d1f02",
+    "description": "Lunch at the campus canteen",
+    "amount": 4.2,
+    "category": "food",
+    "date": "2026-12-03",
+    "createdAt": "2026-12-03T12:45:00.000Z",
+    "updatedAt": "2026-12-03T12:45:00.000Z"
+  },
+  {
+    "id": "e41a7c90-2b6d-4d18-a3f5-7c0e8b2a9d03",
+    "description": "Web Technologies 2 textbook",
+    "amount": 39.99,
+    "category": "education",
+    "date": "2026-12-05",
+    "createdAt": "2026-12-05T15:10:00.000Z",
+    "updatedAt": "2026-12-05T15:10:00.000Z"
+  },
+  {
+    "id": "7d3f9e15-8a40-4c6b-b1d2-5e9a0c3f6b04",
+    "description": "Cinema ticket",
+    "amount": 8,
+    "category": "entertainment",
+    "date": "2026-12-07",
+    "createdAt": "2026-12-07T19:20:00.000Z",
+    "updatedAt": "2026-12-07T19:20:00.000Z"
+  },
+  {
+    "id": "a29c5e68-4d7f-4b0a-9c31-1f8d6e2b7a05",
+    "description": "Groceries for the week",
+    "amount": 52.75,
+    "category": "food",
+    "date": "2026-12-09",
+    "createdAt": "2026-12-09T17:05:00.000Z",
+    "updatedAt": "2026-12-09T17:05:00.000Z"
+  },
+  {
+    "id": "5f1b8d43-6e92-4a7c-8d04-2c7e9a1b3f06",
+    "description": "Mobile data plan",
+    "amount": 12,
+    "category": "utilities",
+    "date": "2026-12-10",
+    "createdAt": "2026-12-10T09:00:00.000Z",
+    "updatedAt": "2026-12-10T09:00:00.000Z"
+  }
+]
