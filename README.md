@@ -1,15 +1,15 @@
 # Assignment 1 - Expenses API (Node.js, no frameworks)
 
 A small JSON API built with the Node.js built-in `http` module. Data is stored in `data/expenses.json`.
-Github link: https://github.com/yerbolaiserik-wq/Web-Back---End.git
+- Github link: https://github.com/yerbolaiserik-wq/Web-Back---End.git
 
 
 ## Student
 
-Full name  Aisyerik Yerbol 
-Group SE-2536 
-Student ID 254319
-Variant  9 - Expenses (`/api/expenses`, filter by `category`) 
+- Full name  Aisyerik Yerbol 
+- Group SE-2536 
+- Student ID 254319
+- Variant  9 - Expenses (`/api/expenses`, filter by `category`) 
 
 ## Install and run
 
