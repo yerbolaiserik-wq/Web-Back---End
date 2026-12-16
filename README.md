@@ -6,10 +6,10 @@ A small JSON API built with the Node.js built-in `http` module. Data is stored i
 
 ## Student
 
-- Full name  Aisyerik Yerbol 
-- Group SE-2536 
-- Student ID 254319
-- Variant  9 - Expenses (`/api/expenses`, filter by `category`) 
+- Full name:  Aisyerik Yerbol 
+- Group: SE-2536 
+- Student ID: 254319
+- Variant:  9 - Expenses (`/api/expenses`, filter by `category`) 
 
 ## Install and run
 
