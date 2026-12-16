@@ -75,4 +75,4 @@ Import `postman/assignment1.postman_collection.json` (Collection v2.1) into Post
 
 ## AI usage statement
 
-I used Claude to explain the fundamentals of the node js, the concept and how to work with the Postman, and to test the server with curl. It reviewed the code and identified the flaws, gave examples.
+I used Claude to explain the fundamentals of the node js, the concept and how to work with the Postman, and how to push to the github. It reviewed the code and server output on the browser and identified the flaws, gave examples.
